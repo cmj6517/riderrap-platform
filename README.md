@@ -32,5 +32,6 @@
 ## 배포
 
 - GitHub Pages: `https://cmj6517.github.io/riderrap-platform/` (`main` 브랜치 루트)
-- Vercel 원클릭 Import: `https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fcmj6517%2Friderrap-platform`
+- Vercel 프로덕션: `https://riderrap-platform.vercel.app/` (GitHub `main` 연동 자동 배포)
+- Vercel 원클릭 Import(재연결용): `https://vercel.com/new/import?s=https%3A%2F%2Fgithub.com%2Fcmj6517%2Friderrap-platform`
 - 로컬 백업: `downloads/riderrap-platform.html`
